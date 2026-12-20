@@ -113,6 +113,7 @@
 | O-RAN Intelligence Orchestration Framework for Quality-Driven xApp | IEEE TMC | **ML Orchestration** | [![Paper](https://img.shields.io/badge/Paper-IEEE-blue)](https://doi.org/10.1109/TMC.2025.3527707) |
 | ML-Driven xApp for Network Slicing in 6G O-RAN | IEEE ICC Workshops | **DRL Slicing** | [![Paper](https://img.shields.io/badge/Paper-IEEE-blue)](https://doi.org/10.1109/ICCWorkshops67674.2025.11162211) |
 | RSLAQ - Robust SLA-driven 6G O-RAN QoS xApp | arXiv | **DRL** | [![Paper](https://img.shields.io/badge/Paper-arXiv-red)](https://arxiv.org/abs/2504.09187) |
+| ReMynd | Local photographic memory for your Mac and your AI agents. | - | [remyndai.com](https://remyndai.com) |
 
 </details>
 
